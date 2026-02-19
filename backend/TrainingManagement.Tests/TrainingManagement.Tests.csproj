@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TrainingManagement.Application\TrainingManagement.Application.csproj" />
+    <ProjectReference Include="..\TrainingManagement.Domain\TrainingManagement.Domain.csproj" />
+    <ProjectReference Include="..\TrainingManagement.Infrastructure\TrainingManagement.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
+

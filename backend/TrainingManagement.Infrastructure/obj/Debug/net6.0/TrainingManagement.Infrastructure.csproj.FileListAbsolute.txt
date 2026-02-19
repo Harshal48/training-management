@@ -1,0 +1,17 @@
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Infrastructure\bin\Debug\net6.0\TrainingManagement.Infrastructure.deps.json
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Infrastructure\bin\Debug\net6.0\TrainingManagement.Infrastructure.dll
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Infrastructure\bin\Debug\net6.0\TrainingManagement.Infrastructure.pdb
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Infrastructure\bin\Debug\net6.0\TrainingManagement.Application.dll
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Infrastructure\bin\Debug\net6.0\TrainingManagement.Domain.dll
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Infrastructure\bin\Debug\net6.0\TrainingManagement.Application.pdb
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Infrastructure\bin\Debug\net6.0\TrainingManagement.Domain.pdb
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Infrastructure\obj\Debug\net6.0\TrainingManagement.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Infrastructure\obj\Debug\net6.0\TrainingManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Infrastructure\obj\Debug\net6.0\TrainingManagement.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Infrastructure\obj\Debug\net6.0\TrainingManagement.Infrastructure.AssemblyInfo.cs
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Infrastructure\obj\Debug\net6.0\TrainingManagement.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Infrastructure\obj\Debug\net6.0\TrainingManagement.Infrastructure.csproj.CopyComplete
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Infrastructure\obj\Debug\net6.0\TrainingManagement.Infrastructure.dll
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Infrastructure\obj\Debug\net6.0\refint\TrainingManagement.Infrastructure.dll
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Infrastructure\obj\Debug\net6.0\TrainingManagement.Infrastructure.pdb
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Infrastructure\obj\Debug\net6.0\ref\TrainingManagement.Infrastructure.dll

@@ -1,0 +1,65 @@
+/* Simple, clean styling (no UI library) */
+.layout {
+  min-height: 100vh;
+  background: #f6f7fb;
+}
+
+.topbar {
+  height: 56px;
+  background: #0d47a1;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 16px;
+}
+
+.brand {
+  font-weight: 700;
+}
+
+.links {
+  display: flex;
+  gap: 12px;
+  flex: 1;
+}
+
+.topbar a {
+  color: #e3f2fd;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.topbar a:hover {
+  text-decoration: underline;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user {
+  font-size: 13px;
+  opacity: 0.95;
+}
+
+.logout {
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  cursor: pointer;
+}
+
+.logout:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+

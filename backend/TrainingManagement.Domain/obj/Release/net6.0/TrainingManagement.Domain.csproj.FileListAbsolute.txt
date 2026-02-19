@@ -1,0 +1,12 @@
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Domain\bin\Release\net6.0\TrainingManagement.Domain.deps.json
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Domain\bin\Release\net6.0\TrainingManagement.Domain.dll
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Domain\bin\Release\net6.0\TrainingManagement.Domain.pdb
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Domain\obj\Release\net6.0\TrainingManagement.Domain.csproj.AssemblyReference.cache
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Domain\obj\Release\net6.0\TrainingManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Domain\obj\Release\net6.0\TrainingManagement.Domain.AssemblyInfoInputs.cache
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Domain\obj\Release\net6.0\TrainingManagement.Domain.AssemblyInfo.cs
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Domain\obj\Release\net6.0\TrainingManagement.Domain.csproj.CoreCompileInputs.cache
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Domain\obj\Release\net6.0\TrainingManagement.Domain.dll
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Domain\obj\Release\net6.0\refint\TrainingManagement.Domain.dll
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Domain\obj\Release\net6.0\TrainingManagement.Domain.pdb
+C:\Users\hkenj\OneDrive\Desktop\webproject\backend\TrainingManagement.Domain\obj\Release\net6.0\ref\TrainingManagement.Domain.dll

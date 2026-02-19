@@ -1,0 +1,31 @@
+<div class="layout">
+  <header class="topbar">
+    <div class="brand">{{ title() }}</div>
+
+    <nav class="links" *ngIf="state().isAuthenticated">
+      <a routerLink="/my-trainings">My Trainings</a>
+      <a *ngIf="isAdmin()" routerLink="/admin/trainings">Admin Trainings</a>
+      <a *ngIf="isAdmin()" routerLink="/admin/users">Users</a>
+      <a *ngIf="isAdmin()" routerLink="/admin/assignments">Assignments</a>
+      <a *ngIf="isAdmin()" routerLink="/admin/monitor">Monitor</a>
+    </nav>
+
+    <div class="right" *ngIf="state().isAuthenticated; else loggedOut">
+      <span class="user">
+        {{ userName() }} ({{ role() }})
+      </span>
+      <button type="button" class="logout" (click)="logout()">Logout</button>
+    </div>
+
+    <ng-template #loggedOut>
+      <div class="right">
+        <a routerLink="/login">Login</a>
+      </div>
+    </ng-template>
+  </header>
+
+  <main class="content">
+    <router-outlet />
+  </main>
+</div>
+
